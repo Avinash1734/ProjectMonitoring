@@ -1,0 +1,20 @@
+:root{
+  --bg:#0f1113; --panel:#1e2124; --muted:#9aa0a6; --accent:#2b6f9e;
+}
+html,body{height:100%;margin:0;background:var(--bg);font-family:Inter, Arial, sans-serif;color:#fff}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:260px;background:#2f3136;padding:28px}
+.brand{font-size:20px;margin-bottom:22px}
+.nav-btn{display:block;width:100%;text-align:left;padding:10px;border:0;background:transparent;color:#ddd;margin:6px 0;cursor:pointer}
+.nav-btn.active{color:#fff;background:rgba(255,255,255,0.03);border-radius:6px}
+.main{margin-left:300px;padding:48px}
+header h1{font-size:48px;margin:0 0 18px}
+.card{background:var(--panel);padding:22px;border-radius:10px;margin-bottom:20px}
+.hidden{display:none}
+table{width:100%;border-collapse:collapse}
+table thead th{border-bottom:1px solid rgba(255,255,255,0.06);padding:10px;text-align:left;color:var(--muted)}
+table tbody td{padding:12px;border-bottom:1px solid rgba(255,255,255,0.02)}
+#dropzone{border:1px dashed rgba(255,255,255,0.04);padding:30px;text-align:center;border-radius:10px}
+#file-input{margin-top:12px}
+button{padding:8px 14px;border-radius:8px;border:0;background:#486b8f;color:#fff;cursor:pointer}
+.summary ul{list-style:none;padding-left:0}
+.summary li{padding:8px 0}
